@@ -19,6 +19,10 @@ An AI coding agent that works across desktop and cloud workspaces — from under
 - Cloud development environments and workspace handoff
 - Reliable delivery workflows: diffs, test evidence, pull requests, and CI feedback
 
+## Open source
+
+- [Furclip Review Starter](https://github.com/eerikinghuang-afk/furclip-review-action) — a free, zero-dependency AI pull request reviewer for GitHub Actions.
+
 ## Links
 
 - Website: [furclip.cn](https://furclip.cn/)
